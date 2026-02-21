@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="../output.css">
+<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<body class="bg-[url('https://i.pinimg.com/736x/c1/93/15/c1931539e9270fa01cbe07529a3fee18.jpg')] bg-cover bg">
+    <div class="w-[90%] h-[60px] m-auto bg-transparent flex items-center justify-between rounded-[20px] sticky top-0 left-0 right-0">
+        <div class="w-1/4 h-full flex items-center px-8">
+            <h1 class="text-3xl font-bold text-gray-300">SIHAK</h1>
+        </div>
+        <div class="w-[70%] h-full flex items-center justify-end px-[80px]">
+            <ul class="flex items-center gap-8 h-full">
+                <li class="text-[16px] h-[60%] w-[70px] flex items-center justify-center text-gray-300 font-bold hover:bg-gray-700 hover:cursor-pointer duration-300 rounded-[10px]">HOME</li>
+                <li class="text-[16px] h-[60%] w-[70px] flex items-center justify-center text-gray-300 font-bold hover:bg-gray-700 hover:cursor-pointer duration-300 rounded-[10px]">ABOUT</li>
+                <li class="text-[16px] h-[60%] w-[80px] flex items-center justify-center text-gray-300 font-bold hover:bg-gray-700 hover:cursor-pointer duration-300 rounded-[10px]">PROJECT</li>
+                <li class="text-[16px] h-[60%] w-[80px] flex items-center justify-center text-gray-300 font-bold hover:bg-gray-700 hover:cursor-pointer duration-300 rounded-[10px]">CONTACT</li>
+                <li class="text-[16px] h-[60%] w-[80px] flex items-center justify-center text-gray-300 font-bold hover:bg-gray-700 hover:cursor-pointer duration-300 rounded-[10px]">OTHER...</li>
+                <li id="menu" class="w-[40px] h-[40px] bg-gray-700 rounded-full flex items-center justify-center hover:bg-gray-800 hover:cursor-pointer">
+                    <i class="fa-solid fa-bars"></i>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div id="mobilemenu" class="w-[15%] h-[300px] absolute right-15 top-14 max-h-0 opacity-0 overflow-hidden 
+ transition-all duration-300  rounded-lg">
+        <ul class="flex flex-col items-center gap-4 mt-5 text-gray-300 font-bold">
+            <li class="w-[60%] h-[40px] hover:bg-gray-900 duration-300 flex items-center justify-center rounded-3xl">Background</li>
+            <li class="w-[60%] h-[40px] hover:bg-gray-900 duration-300 flex items-center justify-center rounded-3xl">Language</li>
+            <li class="w-[60%] h-[40px] hover:bg-gray-900 duration-300 flex items-center justify-center rounded-3xl">Share</li>
+            <li class="w-[60%] h-[40px] hover:bg-gray-900 duration-300 flex items-center justify-center rounded-3xl">Support</li>
+        </ul>
+    </div>
+    <div class="w-[90%] h-[400px] m-auto gap-3 mt-[70px] flex items-center px-30">
+        <div class="w-[60%] h-full">
+            <h1 class="w-full ml-35 text-[18px] font-bold text-blue-400 mt-5">Creative Web Developer</h1>
+            <h1 class="w-full ml-35 text-[30px] text-gray-400 font-bold mt-1">I'm a programmer</h1>
+            <h1 class="w-full ml-35 text-3xl bg-gradient-to-r from-blue-500 via-pink-500 to-purple-500 bg-clip-text text-transparent font-bold mt-2">HONG SIHAK</h1>
+            <p class="w-full ml-35 text-[16px] font-bold text-gray-400 mt-4">Web + UI/UX + AI Content + Video + Social Media</p>
+            <div class="w-full flex items-center justify-left gap-15 mt-6 px-35">
+                <button class="w-[150px] h-[45px] border-2 border-gray-700 text-[16px] font-bold bg-transparent text-gray-300 rounded-[10px] hover:bg-gray-700 hover:cursor-pointer duration-300 flex items-center gap-2 px-3">
+                    <i class="fa-solid fa-circle-user"></i>
+                    View Profile
+                </button>
+                <button class="w-[170px] h-[45px] border-2 border-gray-700 text-[16px] font-bold bg-transparent text-gray-300 rounded-[10px] hover:bg-gray-700 hover:cursor-pointer duration-300 flex items-center gap-2 px-3">
+                    <i class="fa-solid fa-download"></i>
+                    Download CV
+                </button>
+            </div>
+            <div class="w-full mt-10">
+                <ul class="flex items-center justify-center gap-10 text-gray-300 font-bold">
+                    <li class="w-[150px] h-[35px] border-2 border-gray-700 rounded-3xl flex items-center justify-center hover:bg-gray-800 hover:cursor-pointer gap-2">
+                        <i class="fa-brands fa-html5"></i>
+                        Web Dev
+                    </li>
+                    <li class="w-[150px] h-[35px] border-2 border-gray-700 rounded-3xl flex items-center justify-center hover:bg-gray-800 hover:cursor-pointer gap-2">
+                        <i class="fa-solid fa-palette"></i>
+                        UI/UX
+                    </li>
+                    <li class="w-[150px] h-[35px] border-2 border-gray-700 rounded-3xl flex items-center justify-center hover:bg-gray-800 hover:cursor-pointer gap-2">
+                        <i class="fa-solid fa-robot"></i>
+                        AI Content
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="w-[40%] h-full flex items-center justify-center">
+            <div class="w-[80%] h-full rounded-3xl overflow-hidden hover:scale-105 hover:shadow-2xl transition duration-400">
+                <img class="w-full h-full rounded-3xl" src="https://i.pinimg.com/236x/a2/da/00/a2da00646c58b5aac20e7189e6a117a1.jpg" alt=""/>
+            </div>
+        </div>
+    </div>
+</body>
+<!-- Fixed script path; original had a typo (inedx.js) causing JS not to load -->
+<script src="index.js"></script>
+</html>

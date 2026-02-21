@@ -1,0 +1,95 @@
+
+/* 1. TABLET VIEW (Screens smaller than 1024px) */
+@media (max-width: 1024px) {
+  /* Navbar reset */
+  .w-\[90\%\] {
+    width: 95% !important;
+    padding: 0 10px !important;
+  }
+
+  .px-\[80px\] {
+    padding-right: 20px !important;
+  }
+
+  /* Main Section - Stack columns vertically */
+  .flex.items-center.px-30 {
+    flex-direction: column-reverse !important;
+    height: auto !important;
+    padding: 0 20px !important;
+    margin-top: 40px !important;
+  }
+
+  /* Text & Image containers to full width */
+  .w-\[60\%\],
+  .w-\[40\%\] {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Remove the huge left margins from your h1 and p tags */
+  .ml-35 {
+    margin-left: 0 !important;
+    text-align: center !important;
+  }
+
+  /* Center the buttons and skill list */
+  .px-35,
+  .justify-left {
+    padding-left: 0 !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+  }
+
+  /* Adjust the profile image box */
+  .w-\[80\%\] {
+    width: 300px !important;
+    height: 350px !important;
+    margin: 0 auto !important;
+  }
+}
+
+/* 2. MOBILE VIEW (Screens smaller than 640px) */
+@media (max-width: 640px) {
+  /* Navbar text size */
+  h1.text-3xl {
+    font-size: 1.5rem !important;
+  }
+
+  /* Hide the desktop nav links entirely on phones */
+  ul.flex > li:not(#menu) {
+    display: none !important;
+  }
+
+  /* Hero Text Adjustments */
+  .text-\[30px\] {
+    font-size: 22px !important;
+  }
+  .text-3xl {
+    font-size: 26px !important;
+  }
+
+  /* Stack buttons on top of each other on very small phones */
+  .gap-15 {
+    gap: 15px !important;
+  }
+
+  #mobilemenu {
+    width: 200px !important;
+    right: 10px !important;
+  }
+
+  /* Make skill tags wrap nicely */
+  .mt-10 ul {
+    display: grid !important;
+    grid-template-cols: 1fr;
+    place-items: center;
+    gap: 10px !important;
+  }
+}
+
+/* 3. LARGE SCREEN FIX (Prevents it from looking too stretched) */
+@media (min-width: 1536px) {
+  .w-\[90\%\] {
+    max-width: 1400px;
+  }
+}
